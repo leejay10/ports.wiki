@@ -82,3 +82,13 @@ Below is a list of the crew members the app needs to support. Crossed out are on
 * Stargazer
 * Azure Golem
 * Kharidian Exile
+
+### Missing crew types
+
+While the app is in development, many crew types will be missing. When the reader cannot find the proper crew type, it will display a popup like this: 
+
+![](https://i.imgur.com/8WgRHpP.png)
+
+Click on the textarea to automatically select the text, copy it and send it to leejay10 on Discord.
+
+The message will only be displayed once per unknown type.
