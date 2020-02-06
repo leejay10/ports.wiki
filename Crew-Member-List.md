@@ -35,7 +35,7 @@ Below is a list of the crew members the app needs to support. Crossed out are on
 * ~~Trader~~
 * Soothsayer
 * Slate Golem
-* Feral Chimera
+* ~~Feral Chimera~~
 
 ### The Scythe
 
@@ -46,7 +46,7 @@ Below is a list of the crew members the app needs to support. Crossed out are on
 * ~~Merchant~~
 * Cherrywood Golem
 * ~~Bureaucrat~~
-* Sea Witch
+* ~~Sea Witch~~
 
 ### The Bowl
 
