@@ -72,16 +72,16 @@ Below is a list of the crew members the app needs to support. Crossed out are on
 * Sea-fort Guard
 * Pearl Diver
 * Reef Rider
-* Terracotta Merchant 
+* ~~Terracotta Merchant~~
 * Wisp 
 
 ### The Shield
 
-* Zhonghu Player
-* Gu Bodyguard
-* Stargazer
+* ~~Zhonghu Player~~
+* ~~Gu Bodyguard~~
+* ~~Stargazer~~
 * Azure Golem
-* Kharidian Exile
+* ~~Kharidian Exile~~
 
 ### Missing crew types
 
